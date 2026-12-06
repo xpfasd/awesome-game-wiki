@@ -1,6 +1,6 @@
 # Awesome Game Wiki
 
-A curated, English-language collection of 126 game wiki, database, guide, and community knowledge websites. This document is written in an "awesome list" style, but with fuller descriptions so each entry explains what the site is best used for.
+A curated, English-language collection of 127 game wiki, database, guide, and community knowledge websites. This document is written in an "awesome list" style, but with fuller descriptions so each entry explains what the site is best used for.
 
 **Last reviewed:** 2026-05-14  
 
@@ -1208,6 +1208,16 @@ A curated, English-language collection of 126 game wiki, database, guide, and co
 
 
 ---
+
+
+## Independent single-game guides
+
+### 127. [Lost Bitcoin Wiki](https://lostbitcoin-game.wiki/)
+
+**Description:** Lost Bitcoin Wiki is an independent, unofficial player guide to Lost Bitcoin, covering the Bitcoin stick, factory, achievements, companions, co-op, soundtrack, system requirements, and fixes. It cites official game information and separates player reports from verified facts; it is not affiliated with Velto Games or Valve.
+
+
+**Best for:** Lost Bitcoin guides, achievements, factory progression, co-op information, and troubleshooting.
 
 
 ## Source and Verification Notes
