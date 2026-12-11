@@ -1,6 +1,6 @@
 # Awesome Game Wiki
 
-A curated, English-language collection of 125 game wiki, database, guide, and community knowledge websites. This document is written in an "awesome list" style, but with fuller descriptions so each entry explains what the site is best used for.
+A curated, English-language collection of 126 game wiki, database, guide, and community knowledge websites. This document is written in an "awesome list" style, but with fuller descriptions so each entry explains what the site is best used for.
 
 **Last reviewed:** 2026-05-14  
 
@@ -1195,6 +1195,15 @@ A curated, English-language collection of 125 game wiki, database, guide, and co
 
 
 **Best for:** Characters, weapon grids, raids, events, classes, summons, and progression planning.
+
+
+## Roblox RPG reference
+
+### 126. [Anime Pixel Legends Wiki](https://animepixellegends-game.wiki/)
+
+**Description:** An independent fan reference for the Roblox turn-based RPG Anime Pixel Legends. It covers redeem codes, hero tiers, team compositions, gear, and progression by account level.
+
+**Best for:** Finding game codes, comparing lineups, and planning progression through story stages and raids.
 
 
 ---
